@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-quote-shelf",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "金句馆：在 DSH Go 里收藏名人名言、古诗词和你喜欢的句子。",
   "license": "MIT",
   "type": "module",

@@ -64,6 +64,6 @@ dsh plugin --profile web remove dsh-go-quote-shelf
 
 ## 替代方案（不用 npm）
 
-1. **GitHub Releases + 本地导入（已备好）**：仓库已发布 `v0.1.0`，附件是 `dsh-go-quote-shelf-0.1.0.tgz`。朋友下载后，在 Android App 里选 **设置 › 插件 › 已安装 › 从本地导入** 即可安装。这条路线不需要 npm，也不需要 GitHub 登录。
+1. **GitHub Releases + 本地导入（已备好）**：仓库已发布 `v0.1.1`，附件是 `dsh-go-quote-shelf-0.1.1.tgz`。朋友下载后，在 Android App 里选 **设置 › 插件 › 已安装 › 从本地导入** 即可安装。这条路线不需要 npm，也不需要 GitHub 登录。
 2. **社区目录（DSH Market Pro）**：本仓库公开、带 `dsh-plugin` topic 和简介，满足 [awesome-dsh-plugin-pro](https://github.com/bruc3van/awesome-dsh-plugin-pro/blob/main/CONTRIBUTING.md) 的收录条件，会被它的每日发现流程收进待审核队列；审核通过后，App 的 **设置 › 插件 › 插件市场 › 社区目录** 会以 Git 源显示它，可一键安装（需要主机能访问 GitHub）。这不是官方 DSH Go 市场，审核时间不保证。
 3. **等 npm 恢复**：账号找回或新注册后，按上面的 1–3 步补发 npm 包并提交官方市场的 PR。
