@@ -1,0 +1,26 @@
+{
+  "name": "dsh-go-quote-shelf",
+  "version": "0.1.0",
+  "title": {
+    "zh": "金句馆",
+    "en": "Quote Shelf"
+  },
+  "summary": {
+    "zh": "收藏名人名言、古诗词和你喜欢的句子：输入框、剪贴板、对话回复都能收，带每日一句、随机一句、名句馆与 Markdown 导出。",
+    "en": "Collect famous quotes, classical Chinese poetry and lines you love from the composer, clipboard or a reply, with daily and random picks, a built-in library and Markdown export."
+  },
+  "category": "productivity",
+  "tags": [
+    "android"
+  ],
+  "keywords": [
+    "金句",
+    "名言",
+    "古诗词",
+    "摘抄",
+    "quotes",
+    "poetry"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/SHUKAIX/dsh-go-quote-shelf"
+}

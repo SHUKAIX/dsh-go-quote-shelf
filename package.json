@@ -1,0 +1,105 @@
+{
+  "name": "dsh-go-quote-shelf",
+  "version": "0.1.0",
+  "description": "金句馆：在 DSH Go 里收藏名人名言、古诗词和你喜欢的句子。",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "dsh-go",
+    "quotes",
+    "poetry",
+    "金句",
+    "名言",
+    "古诗词"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SHUKAIX/dsh-go-quote-shelf.git"
+  },
+  "homepage": "https://github.com/SHUKAIX/dsh-go-quote-shelf#readme",
+  "bugs": {
+    "url": "https://github.com/SHUKAIX/dsh-go-quote-shelf/issues"
+  },
+  "engines": {
+    "dsh": ">=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "金句馆",
+      "en": "Quote shelf"
+    },
+    "icon": "quote",
+    "minApp": "2.3.3",
+    "wants": [
+      "clipboard",
+      "draft",
+      "message"
+    ],
+    "contributes": {
+      "composer.actions": [
+        {
+          "id": "save-draft",
+          "label": {
+            "zh": "记金句",
+            "en": "Save quote"
+          },
+          "icon": "bookmark"
+        },
+        {
+          "id": "random-quote",
+          "label": {
+            "zh": "随机一句",
+            "en": "Random"
+          },
+          "icon": "quote"
+        }
+      ],
+      "message.actions": [
+        {
+          "id": "save-message",
+          "label": {
+            "zh": "收藏金句",
+            "en": "Save quote"
+          },
+          "icon": "bookmark"
+        }
+      ],
+      "composer.strip": [
+        {
+          "id": "daily",
+          "icon": "quote",
+          "panel": "library"
+        }
+      ],
+      "panels": [
+        {
+          "id": "library",
+          "title": {
+            "zh": "金句馆",
+            "en": "Quote shelf"
+          },
+          "icon": "quote",
+          "placement": [
+            "chat.panel",
+            "session.tab",
+            "features"
+          ],
+          "presentation": "sheet"
+        }
+      ]
+    }
+  }
+}
