@@ -2,11 +2,13 @@
 
 包与市场条目已经按 GitHub 用户名 `SHUKAIX` 填好，本地也已完成第一次提交。剩下三步需要你的 GitHub / npm 账号。
 
-- 仓库（还没建）：<https://github.com/SHUKAIX/dsh-go-quote-shelf>
+- 仓库（已创建并推送）：<https://github.com/SHUKAIX/dsh-go-quote-shelf>
 - npm 包（还没发）：<https://www.npmjs.com/package/dsh-go-quote-shelf>
 - 本机代码：`/root/.dsh/dsh-go/plugins/dsh-go-quote-shelf`
 
-## 1. 建 GitHub 仓库并推送
+官方 DSH Go 市场必须从 npm 公开包安装，所以没有 npm 时只能走文末的「替代方案」。
+
+## 1. 建 GitHub 仓库并推送（已完成）
 
 在 GitHub 新建一个**公开**仓库 `dsh-go-quote-shelf`（不要勾选 README / LICENSE），然后：
 
@@ -59,3 +61,9 @@ dsh plugin --profile web remove dsh-go-quote-shelf
 `$DSH_HOME/dsh-go/dsh-go-quote-shelf.state.json`，换安装方式不会丢。
 
 以后改版本：升 `package.json` 的 `version`、重新 `npm publish`，并把市场仓库 `plugins/dsh-go-quote-shelf.json` 的 `version` 改成同一个精确版本。
+
+## 替代方案（不用 npm）
+
+1. **GitHub Releases + 本地导入（已备好）**：仓库已发布 `v0.1.0`，附件是 `dsh-go-quote-shelf-0.1.0.tgz`。朋友下载后，在 Android App 里选 **设置 › 插件 › 已安装 › 从本地导入** 即可安装。这条路线不需要 npm，也不需要 GitHub 登录。
+2. **社区目录（DSH Market Pro）**：本仓库公开、带 `dsh-plugin` topic 和简介，满足 [awesome-dsh-plugin-pro](https://github.com/bruc3van/awesome-dsh-plugin-pro/blob/main/CONTRIBUTING.md) 的收录条件，会被它的每日发现流程收进待审核队列；审核通过后，App 的 **设置 › 插件 › 插件市场 › 社区目录** 会以 Git 源显示它，可一键安装（需要主机能访问 GitHub）。这不是官方 DSH Go 市场，审核时间不保证。
+3. **等 npm 恢复**：账号找回或新注册后，按上面的 1–3 步补发 npm 包并提交官方市场的 PR。

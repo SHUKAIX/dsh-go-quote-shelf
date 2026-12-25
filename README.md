@@ -17,11 +17,11 @@
 
 ## 安装
 
-在 DSH Go 的 **设置 › 插件 › 插件市场 › DSH Go 市场** 搜索 `dsh-go-quote-shelf` 安装；或在主机上执行：
+- **官方市场（上架后）**：DSH Go 的 **设置 › 插件 › 插件市场 › DSH Go 市场** 搜索 `dsh-go-quote-shelf`。
+- **Android 本地导入（不用 npm）**：从 [Releases](https://github.com/SHUKAIX/dsh-go-quote-shelf/releases) 下载 `dsh-go-quote-shelf-0.1.0.tgz`，在 App 里选 **设置 › 插件 › 已安装 › 从本地导入**。
+- **命令行**：`dsh plugin --profile web add dsh-go-quote-shelf`（npm 发布后可用）。
 
-```sh
-dsh plugin --profile web add dsh-go-quote-shelf
-```
+本仓库带 `dsh-plugin` topic 和简介，第三方社区目录 **DSH Market Pro** 的每日发现流程会把它收进待审核队列；审核后可在那里的「社区目录」以 Git 源安装（需要主机能访问 GitHub）。
 
 需要 **DSH Go 2.3.3 及以上**（原生面板使用 v2 视图），主机侧 DSH 0.3.x。
 
